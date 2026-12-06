@@ -1,0 +1,26 @@
+/* Butter & Bloom Bakery: warm and sweet. Cream, cocoa, rose, soft Fraunces italics, Nunito. */
+:root {
+  --bg: #fff8f1; --surface: #ffffff; --tint: #fde9e4; --text: #3b2420; --muted: #6a4f49;
+  --border: #f0d9cf; --input-border: #8c6f68; --brand: #9c3556;
+  --dark: #3b2420; --dark-2: #50322c; --on-dark: #fff6ee; --on-dark-muted: #e9d3c8;
+  --accent: #f6b7c5; --accent-hover: #f9cbd5; --accent-edge: #e48fa3; --on-accent: #3b2420;
+  --focus: #1d4ed8; --focus-on-dark: #ffd6a0;
+  --font-display: "Fraunces", Georgia, serif; --font-body: "Nunito", system-ui, sans-serif;
+  --display-weight: 600; --display-tracking: -0.02em;
+  --radius: 22px; --radius-sm: 12px; --btn-radius: 999px; --star: #9c3556;
+  --card-ratio: 1;
+}
+.hero--split { background: linear-gradient(180deg, #fde9e4 0%, var(--bg) 100%); }
+.hero h1 em { font-style: italic; font-weight: 500; color: var(--brand); }
+.hero-photo img { border-radius: 999px 999px 28px 28px; aspect-ratio: 4 / 5; object-fit: cover; border: 8px solid var(--surface); box-shadow: 0 24px 50px rgb(59 36 32 / 0.16); }
+.sticker { position: absolute; right: 4px; top: 18px; width: 116px; height: 116px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; text-align: center; font-family: var(--font-display); font-weight: 600; font-size: 1rem; line-height: 1.2; transform: rotate(8deg); padding: 10px; box-shadow: 0 10px 24px rgb(59 36 32 / 0.18); }
+@media (prefers-reduced-motion: no-preference) { .sticker { transition: transform 0.4s var(--ease); } .hero-photo:hover .sticker { transform: rotate(-4deg); } }
+.menu-grid .card-body h3 { font-size: 1.25rem; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.menu-grid .card-body h3 .price { font-family: var(--font-body); font-size: 1rem; white-space: nowrap; }
+.daily { display: grid; gap: 10px; list-style: none; padding: 0; margin: 0; }
+.daily li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; border-radius: 14px; background: var(--surface); border: 1px dashed #d9b9ad; }
+.daily li strong { color: var(--brand); }
+.cake-steps { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 14px; }
+.cake-steps li { display: flex; gap: 14px; align-items: flex-start; }
+.cake-steps b { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font-family: var(--font-display); }
+.cake-steps p { margin: 0; }

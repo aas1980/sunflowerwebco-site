@@ -1,0 +1,23 @@
+/* Brightwell Home Cleaning: airy, fresh, rounded. Mint on deep teal, Plus Jakarta Sans. */
+:root {
+  --bg: #f5faf9; --surface: #ffffff; --tint: #e4f3ef; --text: #10302f; --muted: #4a605e;
+  --border: #d3e5e1; --input-border: #6b8380; --brand: #0b6b63;
+  --dark: #0f3d3e; --dark-2: #15514f; --on-dark: #f1fbf9; --on-dark-muted: #b9d6d2;
+  --accent: #7fe0c8; --accent-hover: #a2ecda; --accent-edge: #3fae94; --on-accent: #0b2e2d;
+  --focus: #1d4ed8; --focus-on-dark: #ffd166;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif; --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --display-weight: 800; --display-tracking: -0.03em;
+  --radius: 26px; --radius-sm: 14px; --btn-radius: 999px; --star: #0b6b63;
+}
+.hero--split { background: radial-gradient(1200px 500px at 90% -10%, #d8f3ec 0%, transparent 60%), var(--bg); }
+.hero-photo img { border-radius: 200px 200px var(--radius) var(--radius); aspect-ratio: 4 / 5; object-fit: cover; }
+.hero-badge { position: absolute; left: -6px; bottom: 22px; background: var(--surface); color: var(--text); border-radius: 18px; padding: 12px 16px; box-shadow: 0 14px 34px rgb(15 61 62 / 0.16); display: flex; gap: 10px; align-items: center; font-weight: 700; font-size: 0.95rem; max-width: 250px; }
+.hero-badge svg { width: 28px; height: 28px; color: var(--brand); flex: none; }
+@media (min-width: 900px) { .hero-badge { left: -28px; } }
+.pill-price { display: inline-block; margin-top: 6px; padding: 4px 12px; border-radius: 999px; background: var(--tint); color: var(--text); font-weight: 700; font-size: 0.92rem; }
+.rooms .card img { aspect-ratio: 16 / 10; }
+.rooms .check-list { font-size: 0.98rem; }
+.plan-cards .card { padding: 26px; }
+.plan-cards .card.is-featured { background: var(--dark); color: var(--on-dark); border-color: var(--dark); }
+.plan-cards .card.is-featured .muted { color: var(--on-dark-muted); }
+.plan-cards .card.is-featured .pill-price { background: var(--accent); color: var(--on-accent); }

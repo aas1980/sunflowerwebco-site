@@ -1,0 +1,35 @@
+/* Linden Row Law: formal and calm. Navy, parchment, a thin gold rule, Libre Baskerville. */
+:root {
+  --bg: #f8f6f1; --surface: #ffffff; --tint: #efebe2; --text: #16213a; --muted: #4b5368;
+  --border: #ddd7ca; --input-border: #6c7285; --brand: #1f3f78;
+  --dark: #14213d; --dark-2: #1d2f55; --on-dark: #f6f3ec; --on-dark-muted: #c3c9d8;
+  --accent: #c9a45c; --accent-hover: #d8b877; --accent-edge: #c9a45c; --on-accent: #14213d;
+  --focus: #1d4ed8; --focus-on-dark: #f0cf8a;
+  --font-display: "Libre Baskerville", Georgia, serif; --font-body: "Source Sans 3", system-ui, sans-serif;
+  --display-weight: 400; --display-tracking: -0.01em;
+  --h1: clamp(2rem, 3vw + 1rem, 3.3rem); --h2: clamp(1.6rem, 1.6vw + 1rem, 2.3rem);
+  --radius: 2px; --radius-sm: 2px; --star: #1f3f78;
+}
+.hero--law { background: var(--dark); color: var(--on-dark); padding-block: clamp(40px, 6vw, 96px); }
+.hero--law .hero-grid { display: grid; gap: 36px; align-items: center; }
+@media (min-width: 900px) { .hero--law .hero-grid { grid-template-columns: 1.15fr 0.85fr; } }
+.hero--law .hero-photo img { border: 1px solid var(--accent); padding: 8px; aspect-ratio: 4 / 3; object-fit: cover; }
+.gold-rule { width: 64px; height: 2px; background: var(--accent); margin: 0 0 20px; border: 0; }
+.practice { display: grid; gap: 24px; }
+@media (min-width: 820px) { .practice { grid-template-columns: 1fr 1fr; } }
+.practice article { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--dark); padding: 28px; }
+.practice h3 { font-size: 1.4rem; }
+.practice ul { margin: 0 0 1em; padding: 0; list-style: none; display: grid; gap: 0; }
+.practice li { padding: 10px 0; border-bottom: 1px solid var(--border); }
+.practice li strong { display: block; }
+.practice li span { color: var(--muted); font-size: 0.96rem; }
+.fee { font-size: 0.95rem; color: var(--muted); margin: 0; }
+.bio { display: grid; gap: 28px; align-items: start; }
+@media (min-width: 860px) { .bio { grid-template-columns: 0.8fr 1.2fr; } }
+.monogram { aspect-ratio: 1; max-width: 280px; display: grid; place-items: center; background: var(--dark); color: var(--accent); font-family: var(--font-display); font-size: 4.2rem; border: 1px solid var(--accent); outline: 1px solid var(--dark); outline-offset: 6px; }
+.creds { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.creds li { padding-left: 18px; position: relative; }
+.creds li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 8px; height: 1px; background: var(--brand); }
+.review { border-radius: 0; border-left: 3px solid var(--accent); }
+.review blockquote { font-family: var(--font-display); font-size: 1rem; line-height: 1.6; }
+.confidential { border: 1px solid var(--border); background: var(--tint); padding: 14px 16px; font-size: 0.95rem; margin: 0; }

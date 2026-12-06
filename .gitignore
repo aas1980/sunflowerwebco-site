@@ -1,0 +1,26 @@
+# Netlify local state
+.netlify/
+
+# Check-script output (290 MB of PNG + JSON reports)
+screenshots/
+
+# Full-size Unsplash originals: keep only the credits file
+samples-originals/*
+!samples-originals/CREDITS.md
+
+# Social media artwork (not code)
+social/
+
+# Secrets and local overrides, should they ever appear
+.env
+.env.*
+
+# Tooling and OS noise
+node_modules/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

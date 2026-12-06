@@ -1,0 +1,31 @@
+/* Hedgerow Tree Care: rooted and outdoorsy. Forest green, bark, ochre, Zilla Slab. */
+:root {
+  --bg: #f7f3ea; --surface: #fffdf8; --tint: #ede6d6; --text: #1d2b22; --muted: #50584f;
+  --border: #ddd3bf; --input-border: #75705f; --brand: #2f6b3f;
+  --dark: #1f3b2c; --dark-2: #2a4d3a; --on-dark: #f6f1e4; --on-dark-muted: #c8d3c3;
+  --accent: #e3b04b; --accent-hover: #ecc26f; --accent-edge: #b88a2a; --on-accent: #1d2b22;
+  --focus: #1d4ed8; --focus-on-dark: #ffd98a;
+  --font-display: "Zilla Slab", Georgia, serif; --font-body: "Source Sans 3", system-ui, sans-serif;
+  --display-weight: 700; --display-tracking: -0.01em;
+  --radius: 14px; --radius-sm: 8px; --star: #8a5a00;
+  --hero-overlay: linear-gradient(90deg, rgb(20 38 28 / 0.95) 0%, rgb(20 38 28 / 0.88) calc(max((100vw - 1160px) / 2, 0px) + 620px), rgb(20 38 28 / 0.25) 100%);
+}
+.storm { background: #7a2e12; color: #fff6ee; }
+.storm .container { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; justify-content: center; padding-block: 10px; text-align: center; }
+.storm p { margin: 0; font-weight: 600; }
+.storm a { color: #fff6ee; font-weight: 800; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+.storm a svg { width: 20px; height: 20px; flex: none; }
+.storm :focus-visible { outline-color: #ffd98a; }
+.services-list { display: grid; gap: 24px; }
+@media (min-width: 760px) { .services-list { grid-template-columns: repeat(2, 1fr); } }
+.service-row { display: grid; grid-template-columns: 1fr; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+@media (min-width: 560px) { .service-row { grid-template-columns: 0.9fr 1.1fr; } }
+.service-row img { width: 100%; height: 100%; min-height: 200px; object-fit: cover; }
+.service-row .card-body h3 { font-size: 1.35rem; }
+.ring-heading { display: flex; align-items: center; gap: 12px; }
+.ring-heading svg { width: 34px; height: 34px; color: var(--brand); flex: none; }
+.safety { display: grid; gap: 16px; }
+@media (min-width: 760px) { .safety { grid-template-columns: repeat(3, 1fr); } }
+.safety > div { padding: 22px; border-radius: var(--radius); background: rgb(255 255 255 / 0.06); border: 1px solid rgb(255 255 255 / 0.18); }
+.safety h3 { color: var(--on-dark); }
+.safety p { color: var(--on-dark-muted); margin: 0; }
