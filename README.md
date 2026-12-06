@@ -1,5 +1,24 @@
 # sunflowerwebco.com
 
+**Live:** <https://sunflowerwebco.com>  ·  **Sample sites:** <https://sunflowerwebco.com/samples/>
+
+The business site for Sunflower Web Co., a one-person web design studio for local service
+companies in Overland Park and Johnson County, KS, plus 10 sample client sites (8 one-page trade sites, a
+5-page site and an 8-page site with a booking demo).
+
+**How it was built:** Adam Spence wrote the brief, made every design and content decision and
+reviewed each release. The code was written by AI coding agents (Claude Code) that he directs.
+Every change goes through the automated checks below (layout at four screen sizes, contrast of
+every rendered text element, keyboard focus, links, honesty words, page weight) before it
+deploys to Netlify.
+
+Stack: plain HTML, CSS and a little vanilla JavaScript; Node scripts with headless Chrome for
+checks and image builds; Netlify hosting and forms.
+
+---
+
+## Notes
+
 Adam's own business site for **Sunflower Web Co.** One page plus a thanks page and a 404,
 plain HTML + CSS + a little vanilla JavaScript (about 3 KB). No framework, no build step.
 Built on the same approach as the Maple & Main sample (`../sample-local-service-site`).
